@@ -1,0 +1,86 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#expansion",
+      "color": {
+        "a": 1,
+        "rgb": 854151
+      }
+    },
+    {
+      "query": "",
+      "color": {
+        "a": 1,
+        "rgb": 4588447
+      }
+    },
+    {
+      "query": "tag:#raid",
+      "color": {
+        "a": 1,
+        "rgb": 7471528
+      }
+    },
+    {
+      "query": "",
+      "color": {
+        "a": 1,
+        "rgb": 10229662
+      }
+    },
+    {
+      "query": "tag:#boss",
+      "color": {
+        "a": 1,
+        "rgb": 12466099
+      }
+    },
+    {
+      "query": "",
+      "color": {
+        "a": 1,
+        "rgb": 14178155
+      }
+    },
+    {
+      "query": "tag:#monster",
+      "color": {
+        "a": 1,
+        "rgb": 15563091
+      }
+    },
+    {
+      "query": "",
+      "color": {
+        "a": 1,
+        "rgb": 16632358
+      }
+    },
+    {
+      "query": "tag:#ability",
+      "color": {
+        "a": 1,
+        "rgb": 15792417
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": -0.7,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 0.184604316546763,
+  "collapse-forces": false,
+  "centerStrength": 0.494791666666667,
+  "repelStrength": 20,
+  "linkStrength": 1,
+  "linkDistance": 30,
+  "scale": 0.17110798426197107,
+  "close": false
+}

@@ -1,0 +1,17 @@
+{
+  "snippets_file": "dgraph : ```desmos-graph$nl$left=-10;right=10;$nl$top=10;bottom=-10;$nl$---$nl$$end$$nl$```\n\npblock : ```python$nl$$end$$nl$```\n\ndvjs : ```dataviewjs$nl$dv.table([\"\", \"\"], // Each string is a column$nl$    \t[[], [], [], [], ]) // Each list is an row$nl$```\n\ncsblock : ```csharp$nl$$end$$nl$```",
+  "snippets": [
+    "dgraph : ```desmos-graph$nl$left=-10;right=10;$nl$top=10;bottom=-10;$nl$---$nl$$end$$nl$```",
+    "pblock : ```python$nl$$end$$nl$```",
+    "dvjs : ```dataviewjs$nl$dv.table([\"\", \"\"], // Each string is a column$nl$    \t[[], [], [], [], ]) // Each list is an row$nl$```",
+    "csblock : ```csharp$nl$$end$$nl$```"
+  ],
+  "endSymbol": "$end$",
+  "newlineSymbol": "$nl$",
+  "stopSymbol": "$tb$",
+  "pasteSymbol": "$pst$",
+  "useTab": true,
+  "useSpace": false,
+  "wordDelimiters": "$()[]{}<>,.!?;:'\"\\/",
+  "isWYSIWYG": true
+}

@@ -1,0 +1,18 @@
+{
+  "alwaysUpdateLinks": true,
+  "promptDelete": false,
+  "showLineNumber": false,
+  "smartIndentList": true,
+  "rightToLeft": false,
+  "useTab": true,
+  "showInlineTitle": true,
+  "newFileLocation": "folder",
+  "attachmentFolderPath": "Assets",
+  "userIgnoreFilters": null,
+  "defaultViewMode": "preview",
+  "strictLineBreaks": false,
+  "newFileFolderPath": "Zettelkasten",
+  "showUnsupportedFiles": true,
+  "propertiesInDocument": "visible",
+  "spellcheck": false
+}

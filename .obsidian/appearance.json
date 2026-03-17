@@ -1,0 +1,17 @@
+{
+  "accentColor": "#a11ac7",
+  "cssTheme": "Things",
+  "interfaceFontFamily": "Monaco",
+  "baseFontSize": 16,
+  "nativeMenus": true,
+  "enabledCssSnippets": [
+    "Custom Callouts",
+    "MCL Multi Column",
+    "header_colors"
+  ],
+  "textFontFamily": "Josefin Sans",
+  "theme": "obsidian",
+  "translucency": true,
+  "monospaceFontFamily": "Fira Code",
+  "baseFontSizeAction": false
+}

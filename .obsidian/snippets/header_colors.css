@@ -1,0 +1,18 @@
+.cm-header-1, .markdown-preview-view h1 {
+  color: #fde725 !important; /* Bright yellow */
+}
+.cm-header-2, .markdown-preview-view h2 {
+  color: #7ad151 !important; /* Yellow-green */
+}
+.cm-header-3, .markdown-preview-view h3 {
+  color: #22a884 !important; /* Green-turquoise */
+}
+.cm-header-4, .markdown-preview-view h4 {
+  color: #2a788e !important; /* Teal-cyan */
+}
+.cm-header-5, .markdown-preview-view h5 {
+  color: #414487 !important; /* Indigo */
+}
+.cm-header-6, .markdown-preview-view h6 {
+  color: #440154 !important; /* Deep violet */
+}
